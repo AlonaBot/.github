@@ -75,7 +75,6 @@ function generateHero(mode) {
         dotOp: '0.52',
         cyanGlowOp: '0.16',
         orangeGlowOp: '0.11',
-        tick: '#39507A',
         logoBottom: '#E7F1FF',
         wordAlona: '#E7F1FF',
         wordBot: '#52D7EB',
@@ -88,7 +87,6 @@ function generateHero(mode) {
         dotOp: '0.58',
         cyanGlowOp: '0.12',
         orangeGlowOp: '0.08',
-        tick: '#B8CADC',
         logoBottom: '#1F2A44',
         wordAlona: '#1F2A44',
         wordBot: '#087B91',
@@ -121,13 +119,6 @@ function generateHero(mode) {
     <rect x="0" y="0" width="900" height="156" fill="url(#hero-dots-${mode})"/>
     <rect x="0" y="0" width="900" height="156" fill="url(#hero-glow-cyan-${mode})"/>
     <rect x="0" y="0" width="900" height="156" fill="url(#hero-glow-orange-${mode})"/>
-  </g>
-
-  <g fill="none" stroke="${t.tick}" stroke-width="1.1" stroke-linecap="round" opacity="0.65">
-    <path d="M16 24 V16 H24"/>
-    <path d="M876 16 H884 V24"/>
-    <path d="M16 132 V140 H24"/>
-    <path d="M876 140 H884 V132"/>
   </g>
 
   <g transform="translate(268.52 29.36) scale(1.52)">
