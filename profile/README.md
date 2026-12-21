@@ -1,40 +1,52 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/AlonaBot/AlonaBot/main/docs/assets/mascot.png" alt="AlonaBot 吉祥物" width="180">
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-night.svg"><img alt="AlonaBot" src="assets/hero-day.svg" width="100%"></picture>
 
-<p align="center">
-  轻量级、跨平台的 Go 聊天机器人框架。<br>
-</p>
+<p align="center"><strong>A modular chatbot framework in Go.</strong> Connect chat platforms, plugins and AI tools.</p>
 
-<p align="center">
-  <a href="https://alonabot.github.io/docs/">阅读文档</a> ·
-  <a href="https://github.com/AlonaBot/AlonaBot/releases">下载 AlonaBot</a> ·
-  <a href="https://github.com/AlonaBot/plugin-store">发现组件</a> ·
-  <a href="https://github.com/AlonaBot/AlonaBot/discussions">交流讨论</a>
-</p>
+<p align="center"><a href="README.zh-CN.md">简体中文</a> · <a href="https://alonabot.github.io/">Docs</a> · <a href="https://github.com/AlonaBot/AlonaBot/releases">Releases</a> · <a href="https://github.com/AlonaBot/plugin-store">Registry</a></p>
 
-AlonaBot 用 Go 构建机器人的核心能力，通过 Adapter 连接聊天平台，通过插件扩展功能，通过 Agent 接入 AI，并提供 WebUI 集中管理配置、组件与运行状态。官方组件可以按需安装，也可以替换为社区或自己的实现。
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-core-night.svg"><img alt="Core" src="assets/sec-core-day.svg" width="100%"></picture>
 
-独立进程部署让组件之间保持故障隔离；支持休眠的插件可以在空闲时退出，收到任务后自动唤醒。开发插件时，可直接使用命令与事件注册、SQLite 存储、配置表单、热重载和基于真实 Core 的测试套件，专注实现机器人的功能。
+<table align="center">
+<tr>
+<td align="center" valign="top" width="836" colspan="2"><h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-core-night.svg"><img alt="core" src="assets/tag-core-day.svg"></picture><br><a href="https://github.com/AlonaBot/AlonaBot">AlonaBot</a></h3>Run bots, manage processes and build plugins with the Go SDK.<br><br><a href="https://github.com/AlonaBot/AlonaBot/releases"><img alt="Release" src="https://img.shields.io/github/v/release/AlonaBot/AlonaBot?style=flat-square&label=Release&labelColor=1F2A44&color=18A7BE"></a> <a href="https://github.com/AlonaBot/AlonaBot/blob/main/go.mod"><img alt="Go" src="https://img.shields.io/github/go-mod/go-version/AlonaBot/AlonaBot?style=flat-square&label=Go&labelColor=1F2A44&color=22B8CF"></a> <a href="https://github.com/AlonaBot/AlonaBot/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/AlonaBot/AlonaBot?style=flat-square&label=Stars&labelColor=1F2A44&color=FF8A2B"></a></td>
+</tr>
+</table>
 
-## 从这里开始
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-components-night.svg"><img alt="Components" src="assets/sec-components-day.svg" width="100%"></picture>
 
-| 构建与使用 | 开发与扩展 |
-| --- | --- |
-| **[AlonaBot](https://github.com/AlonaBot/AlonaBot)**<br>框架核心、SDK 与管理 CLI | **[插件模板](https://github.com/AlonaBot/alonabot-plugin-template)**<br>从示例开始编写 Go 插件，检查并构建多平台发行物 |
-| **[文档](https://alonabot.github.io/docs/)**<br>安装部署、配置与组件开发指南 | **[组件商店](https://github.com/AlonaBot/plugin-store)**<br>发现组件，提交自己的作品 |
+<table align="center">
+<tr>
+<td align="center" valign="top" width="418"><h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-console-night.svg"><img alt="console" src="assets/tag-console-day.svg"></picture><br><a href="https://github.com/AlonaBot/alonabot-webui">alonabot-webui</a></h3>Configure accounts, install components and inspect logs.</td>
+<td align="center" valign="top" width="418"><h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-agent-night.svg"><img alt="agent" src="assets/tag-agent-day.svg"></picture><br><a href="https://github.com/AlonaBot/alonabot-agent">alonabot-agent</a></h3>Connect models, memory and tools.</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="418"><h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-plugin-night.svg"><img alt="plugin" src="assets/tag-plugin-day.svg"></picture><br><a href="https://github.com/AlonaBot/alonabot-plugin-builtin">alonabot-plugin-builtin</a></h3>Show help menus and inspect sessions.</td>
+<td align="center" valign="top" width="418"><h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-adapter-night.svg"><img alt="adapter" src="assets/tag-adapter-day.svg"></picture><br><a href="https://github.com/AlonaBot/alonabot-adapter-telegram">alonabot-adapter-telegram</a></h3>Connect Telegram bots.</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="418"><h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-adapter-night.svg"><img alt="adapter" src="assets/tag-adapter-day.svg"></picture><br><a href="https://github.com/AlonaBot/alonabot-adapter-onebot11">alonabot-adapter-onebot11</a></h3>Connect via OneBot 11 over WebSocket.</td>
+<td align="center" valign="top" width="418"><h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-adapter-night.svg"><img alt="adapter" src="assets/tag-adapter-day.svg"></picture><br><a href="https://github.com/AlonaBot/alonabot-adapter-qq">alonabot-adapter-qq</a></h3>Connect QQ groups, direct messages and channels.</td>
+</tr>
+</table>
 
-## 官方组件
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-infra-night.svg"><img alt="Development" src="assets/sec-infra-day.svg" width="100%"></picture>
 
-| 平台接入 | AI 与管理 |
-| --- | --- |
-| **[Telegram](https://github.com/AlonaBot/alonabot-adapter-telegram)**<br>连接 Telegram，处理消息与媒体 | **[Agent](https://github.com/AlonaBot/alonabot-agent)**<br>模型接入、会话与工具调用 |
-| **[OneBot 11](https://github.com/AlonaBot/alonabot-adapter-onebot11)**<br>通过 OneBot 11 接入平台，当前支持接收 | **[WebUI](https://github.com/AlonaBot/alonabot-webui)**<br>管理配置、组件与运行状态 |
+<table align="center">
+<tr>
+<td align="center" valign="top" width="418"><h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-docs-night.svg"><img alt="docs" src="assets/tag-docs-day.svg"></picture><br><a href="https://github.com/AlonaBot/alonabot.github.io">alonabot.github.io</a></h3>Read deployment and development guides.</td>
+<td align="center" valign="top" width="418"><h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-store-night.svg"><img alt="store" src="assets/tag-store-day.svg"></picture><br><a href="https://github.com/AlonaBot/plugin-store">plugin-store</a></h3>Find components or submit your own.</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="418"><h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-template-night.svg"><img alt="template" src="assets/tag-template-day.svg"></picture><br><a href="https://github.com/AlonaBot/alonabot-plugin-template">alonabot-plugin-template</a></h3>Start a Go plugin with a release workflow.</td>
+<td align="center" valign="top" width="418"><h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-service-night.svg"><img alt="service" src="assets/tag-service-day.svg"></picture><br><a href="https://github.com/AlonaBot/htmlrender">htmlrender</a></h3>Render HTML and Markdown as images.</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="836" colspan="2"><h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-skills-night.svg"><img alt="skills" src="assets/tag-skills-day.svg"></picture><br><a href="https://github.com/AlonaBot/skills">skills</a></h3>Teach coding assistants the AlonaBot SDK and wire protocol.</td>
+</tr>
+</table>
 
-还有 **[Help 插件](https://github.com/AlonaBot/alonabot-plugin-help)**，提供命令列表与身份查询。
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-community-night.svg"><img alt="Community" src="assets/sec-community-day.svg" width="100%"></picture>
 
-## 一起完善 AlonaBot
+<p align="center"><a href="https://alonabot.github.io/docs/tutorial/project">Build a plugin</a> · <a href="https://github.com/AlonaBot/AlonaBot/blob/main/CONTRIBUTING.md">Contribute</a> · <a href="https://github.com/AlonaBot/AlonaBot/issues/new/choose">Report an issue</a> · <a href="https://github.com/AlonaBot/AlonaBot/discussions">Discussions</a> · <a href="https://qm.qq.com/q/YD36YEiCqI">QQ group</a></p>
 
-欢迎编写插件、接入更多平台、改善文档，或分享你的机器人用法。开发组件可以从 [插件开发指南](https://github.com/AlonaBot/AlonaBot/blob/main/docs/plugin-guide.zh-CN.md) 开始；参与框架开发请阅读 [贡献指南](https://github.com/AlonaBot/AlonaBot/blob/main/CONTRIBUTING.zh-CN.md)。
-
-遇到问题？[提交 Issue](https://github.com/AlonaBot/AlonaBot/issues/new/choose)，附上版本、操作系统和复现步骤；有新想法，欢迎到 [Discussions](https://github.com/AlonaBot/AlonaBot/discussions) 聊聊。
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-night.svg"><img alt="AlonaBot" src="assets/footer-day.svg" width="100%"></picture>

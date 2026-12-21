@@ -1,0 +1,48 @@
+{
+  "sections": [
+    {
+      "id": "core",
+      "index": "01",
+      "title": "Core",
+      "lineStart": 98,
+      "accent": "cyan",
+      "activeDots": [[1, 0, 0.0], [3, 1, 1.1], [2, 2, 2.2]]
+    },
+    {
+      "id": "components",
+      "index": "02",
+      "title": "Components",
+      "lineStart": 162,
+      "accent": "orange",
+      "activeDots": [[3, 0, 0.4], [1, 1, 1.5], [4, 2, 2.6]]
+    },
+    {
+      "id": "infra",
+      "index": "03",
+      "title": "Development",
+      "lineStart": 168,
+      "accent": "slate",
+      "activeDots": [[2, 0, 0.8], [4, 1, 1.9], [0, 2, 3.0]]
+    },
+    {
+      "id": "community",
+      "index": "04",
+      "title": "Community",
+      "lineStart": 154,
+      "accent": "cyan",
+      "activeDots": [[0, 0, 0.2], [2, 1, 1.3], [3, 2, 2.4]]
+    }
+  ],
+  "tags": [
+    { "id": "core",     "label": "CORE",     "tone": "cyan",   "width": 60 },
+    { "id": "console",  "label": "WEBUI",    "tone": "slate",  "width": 67 },
+    { "id": "agent",    "label": "AGENT",    "tone": "blue",   "width": 67 },
+    { "id": "plugin",   "label": "PLUGIN",   "tone": "orange", "width": 74 },
+    { "id": "adapter",  "label": "ADAPTER",  "tone": "green",  "width": 81 },
+    { "id": "docs",     "label": "DOCS",     "tone": "slate",  "width": 60 },
+    { "id": "store",    "label": "REGISTRY", "tone": "cyan",   "width": 88 },
+    { "id": "template", "label": "TEMPLATE", "tone": "cyan",   "width": 88 },
+    { "id": "service",  "label": "SERVICE",  "tone": "slate",  "width": 81 },
+    { "id": "skills",   "label": "SKILLS",   "tone": "orange", "width": 74 }
+  ]
+}
