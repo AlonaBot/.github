@@ -1,0 +1,15 @@
+name: 反馈 / Feedback
+description: 报告问题或提出建议。Report a problem or suggest an improvement.
+body:
+  - type: input
+    id: location
+    attributes:
+      label: 相关位置 / Where
+      description: 可填写页面链接、设计稿或功能名称。Share a page URL, design link, or feature name.
+  - type: textarea
+    id: feedback
+    attributes:
+      label: 问题或建议 / Problem or suggestion
+      description: 你注意到了什么？希望怎样改进？What did you notice? What would you change?
+    validations:
+      required: true
